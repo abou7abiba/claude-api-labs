@@ -1,0 +1,17 @@
+[project]
+name = "lab-02-agent-loop"
+version = "0.1.0"
+description = "Lab 02: the agent loop and tool use (Python)"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.19.0",
+    "python-dotenv>=1.2.4",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.414",
+]

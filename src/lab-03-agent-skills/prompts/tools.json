@@ -1,0 +1,18 @@
+[
+  {
+    "name": "get_recent_tickets",
+    "description": "Get the customer support tickets that were created or updated in the last N days, newest first. Each ticket has its id, subject, customer, plan, channel, category, priority, status, assignee and timestamps (created, first response, resolved, last update). Returns JSON with the report time (as_of), the number of days and the tickets. Use days=7 for a weekly view.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "days": {
+          "type": "integer",
+          "description": "How many days back to look, from 1 to 30. Use 7 for one week."
+        }
+      },
+      "required": ["days"],
+      "additionalProperties": false
+    },
+    "strict": true
+  }
+]

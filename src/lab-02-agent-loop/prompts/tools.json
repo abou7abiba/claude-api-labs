@@ -1,0 +1,38 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Get the current weather for a city. Use this for questions about today or right now.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "The city to get weather for, for example \"Austin\""
+        }
+      },
+      "required": ["city"],
+      "additionalProperties": false
+    },
+    "strict": true
+  },
+  {
+    "name": "get_forecast",
+    "description": "Get the daily weather forecast for a city, starting tomorrow, for 1 to 3 days. Use this for trips and plans after today.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "city": {
+          "type": "string",
+          "description": "The city to get the forecast for, for example \"Austin\""
+        },
+        "days": {
+          "type": "integer",
+          "description": "How many days to forecast, from 1 to 3"
+        }
+      },
+      "required": ["city", "days"],
+      "additionalProperties": false
+    },
+    "strict": true
+  }
+]

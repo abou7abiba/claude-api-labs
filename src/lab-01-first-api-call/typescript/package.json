@@ -1,0 +1,26 @@
+{
+  "name": "lab-01-first-api-call",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lab 01: first calls to the Claude Messages API (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "step1": "tsx src/01_hello_claude.ts",
+    "step2": "tsx src/02_system_prompt_and_effort.ts",
+    "step3": "tsx src/03_multi_turn_chat.ts",
+    "step4": "tsx src/04_streaming.ts",
+    "step5": "tsx src/05_errors_and_refusals.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

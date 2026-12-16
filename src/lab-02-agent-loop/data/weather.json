@@ -1,0 +1,15 @@
+{
+  "_comment": "Fake weather data, used in place of a real weather API. Cities are matched case-insensitively. Denver is left out on purpose so step 3 shows a failed tool call.",
+  "current": {
+    "austin": "95F, sunny, humidity 40%",
+    "seattle": "52F, light rain, wind 10 mph",
+    "chicago": "41F, cloudy and windy",
+    "new york": "68F, partly cloudy"
+  },
+  "forecast": {
+    "austin": ["97F, sunny", "92F, afternoon thunderstorms", "88F, cloudy"],
+    "seattle": ["55F, showers", "58F, overcast", "60F, partly sunny"],
+    "chicago": ["45F, windy", "50F, sunny", "39F, light snow"],
+    "new york": ["70F, sunny", "65F, rain", "62F, cloudy"]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "lab-04-context-management",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lab 04: Context management for long-running agents (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "step1": "tsx src/01_everything_upfront.ts",
+    "step2": "tsx src/02_just_in_time.ts",
+    "step3": "tsx src/03_prompt_caching.ts",
+    "step4": "tsx src/04_compaction.ts",
+    "step5": "tsx src/05_memory.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

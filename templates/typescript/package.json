@@ -1,0 +1,22 @@
+{
+  "name": "lab-NN-name",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lab NN: <topic> (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "step1": "tsx src/01_step_name.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

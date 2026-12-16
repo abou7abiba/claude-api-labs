@@ -1,0 +1,54 @@
+[
+  {
+    "name": "get_recent_tickets",
+    "description": "Get the customer support tickets that were created or updated in the last N days, newest first. Each ticket is a short summary: id, subject, customer, plan, channel, category, priority, status, assignee and timestamps. It does not include the conversation. Use days=7 for a weekly view.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "days": {"type": "integer", "description": "How many days back to look, from 1 to 30. Use 7 for one week."}
+      },
+      "required": ["days"],
+      "additionalProperties": false
+    },
+    "strict": true
+  },
+  {
+    "name": "get_ticket_thread",
+    "description": "Get the full conversation of one ticket: the customer's messages, agent replies, pasted logs and internal notes. Threads are long (about 5,000 tokens), so open only the tickets you need.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "ticket_id": {"type": "string", "description": "The ticket id, for example \"SUP-1044\"."}
+      },
+      "required": ["ticket_id"],
+      "additionalProperties": false
+    },
+    "strict": true
+  },
+  {
+    "name": "search_help_center",
+    "description": "Search the Acme Cloud help center. Returns up to 3 matching articles (id and title), best match first. Use get_help_article to read one.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {"type": "string", "description": "A few keywords, for example \"2fa code rejected\"."}
+      },
+      "required": ["query"],
+      "additionalProperties": false
+    },
+    "strict": true
+  },
+  {
+    "name": "get_help_article",
+    "description": "Get the full text of one help center article by id, for example \"KB-105\".",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "article_id": {"type": "string", "description": "The article id, for example \"KB-105\"."}
+      },
+      "required": ["article_id"],
+      "additionalProperties": false
+    },
+    "strict": true
+  }
+]

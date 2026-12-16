@@ -1,0 +1,25 @@
+{
+  "name": "lab-03-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lab 03: Agent Skills for a support desk (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "step1": "tsx src/01_upload_skill.ts",
+    "step2": "tsx src/02_report_without_skill.ts",
+    "step3": "tsx src/03_report_with_skill.ts",
+    "step4": "tsx src/04_delete_skill.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

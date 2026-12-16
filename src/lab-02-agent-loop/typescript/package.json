@@ -1,0 +1,26 @@
+{
+  "name": "lab-02-agent-loop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lab 02: the agent loop and tool use (TypeScript)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "step1": "tsx src/01_tool_call_anatomy.ts",
+    "step2": "tsx src/02_agent_loop.ts",
+    "step3": "tsx src/03_parallel_tools_and_errors.ts",
+    "step4": "tsx src/04_tool_runner.ts",
+    "step5": "tsx src/05_web_search_fallback.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
